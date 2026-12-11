@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Agenda</string>
+    <string name="app_title">Agenda de Prioridades</string>
+
+    <!-- Pantalla principal -->
+    <string name="search_hint">Buscar tarea...</string>
+    <string name="filter_priority_description">Filtrar por prioridad</string>
+    <string name="add_task_description">Agregar tarea</string>
+    <string name="empty_state">No hay tareas registradas.\n¡Pulsa + para agregar una!</string>
+
+    <!-- Diálogo de tarea -->
+    <string name="dialog_new_task">Nueva Tarea</string>
+    <string name="dialog_edit_task">Editar Tarea</string>
+    <string name="label_due_date">Fecha límite: %1$s</string>
+    <string name="error_title_required">El título es obligatorio</string>
+
+    <!-- Diálogo de eliminar -->
+    <string name="dialog_delete_title">Eliminar Tarea</string>
+    <string name="dialog_delete_message">¿Estás seguro de que deseas eliminar esta tarea?</string>
+
+    <!-- Acciones -->
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+
+    <!-- Mensajes -->
+    <string name="msg_task_created">Tarea creada</string>
+    <string name="msg_task_updated">Tarea actualizada</string>
+    <string name="msg_task_deleted">Tarea eliminada</string>
+</resources>
